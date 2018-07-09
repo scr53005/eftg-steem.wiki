@@ -4,7 +4,7 @@ In order to promote cross-border investment and provide investors with easy acce
 
 Of course, it can be done using a centralized database and it will fall in the same issues like any centralized system (DDOS attacks, lack of security, single point of failure, data ownership problems, accounting on selling access to the information, and many more)
 
-The Blockchain Competence Centre of the European Commission (Luxembourg) came up with a new approach to build a distributed and decentralized system for EFTG. 
+The Blockchain Competence Centre of the European Commission (Luxembourg) came up with a new approach to build a distributed and decentralized system for EFTG. This new system will be DDoS-resistant, zero-downtime, fault-tolerant and censorship-resistant. 
 
 The system should allow easier cross-border access to regulated information, lower the search time and, potentially, reduce the information access costs. As such, investors will obtain faster results for the information searched because they will no longer have to search through 28 different OAMs but only go to a single entry point. 
 
