@@ -1,0 +1,11 @@
+In order to promote cross-border investment and provide investors with easy access to regulated information, a need got identified to develop a system that offers a single view of the information currently stored at different Member States' infrastructures. 
+Considering the frame of the Capital Market Union and legal obligations of Directive 2004/109/EC, the European Commission (EC) is developing a European Financial Transparency Gateway (EFTG) pilot project, following up on a successful Proof of Concept (PoC) where the feasibility of using blockchain technologies got demonstrated.
+
+Aim of the EFTG Pilot Project consists in developing a blockchain platform infrastructure technically enabling citizens and investors by giving them increased accessibility to public regulated information provided by the participating Officially Appointed Mechanisms (OAM). The EFTG Pilot Project also aims to provide search capability among real Member States' data, such as those from the Annual Financial Reports (AFR) in order to help contribute to further integrated capital markets.
+
+The Blockchain Competence Centre (BLKCC) of the European Commission (EC Luxembourg) came up with a new approach to build a distributed and decentralized platform system tailored to the EFTG needs using a tailored version of the existing and successful Steem Blockchain by extending its capabilities and functionalities. 
+
+In terms of benefits to end-users, the platform system will allow cooperation, provide easier cross-border access to regulated information, lower the search time and reduce the information access costs while preserving the possibility to propose additional value-added data services. Investors will obtain faster results for the information searched because they will no longer have to go through 28 different portals but rather to a single entry point from a single distributed framework across the EU, and data ownership will be retained by their rightful data owners. In addition, the new system will be zero-downtime, fault-tolerant as well as DDoS-resistant.
+
+You can find out more about the scope of this project here:
+https://steemit.com/utopian-io/@sorin.cristescu/european-financial-transparency-gateway
